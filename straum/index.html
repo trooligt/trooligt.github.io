@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Straum — a paddling app for canoe and kayak</title>
+<meta name="description" content="Straum is a paddling app for canoe and kayak: where it is worth paddling right now, and how it will go.">
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+  :root { color-scheme: light dark; --accent: #0e6e7c; --ink: #1b1f20; --muted: #687073; --bg: #f4f3f1; --card: #fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --accent: #4db6c4; --ink: #e8e6e3; --muted: #8b9294; --bg: #080b0c; --card: #131819; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto; padding: 48px 20px 72px; max-width: 38rem;
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    color: var(--ink); background: var(--bg);
+  }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 2rem; }
+  header img { width: 64px; height: 64px; border-radius: 15px; }
+  h1 { font-size: 2rem; line-height: 1.1; letter-spacing: -.02em; margin: 0; }
+  .tag { color: var(--muted); margin: .2rem 0 0; font-size: 1rem; }
+  h2 { font-size: 1.1rem; margin: 2.2em 0 .5em; letter-spacing: -.01em; }
+  ul { padding-left: 1.2em; }
+  li { margin: .4em 0; }
+  a { color: var(--accent); }
+  .lead { font-size: 1.15rem; }
+  .card { background: var(--card); border-radius: 14px; padding: 18px 20px; margin: 1.5rem 0; }
+  .links a { display: block; padding: .35em 0; }
+  .sv { color: var(--muted); font-size: .95rem; border-top: 1px solid #8882; margin-top: 3rem; padding-top: 1.5rem; }
+  footer { color: var(--muted); font-size: .85rem; margin-top: 3rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="icon.png" alt="Straum app icon">
+  <div>
+    <h1>Straum</h1>
+    <p class="tag">A paddling app for canoe and kayak</p>
+  </div>
+</header>
+
+<p class="lead">For most people paddling is an outing, not training. Straum answers
+the question <em>where is it worth paddling right now, and how will it go?</em></p>
+
+<h2>What it does</h2>
+<ul>
+  <li><strong>Water levels and lines.</strong> Rapids need different lines at low
+      and high water. Straum checks today's level from SMHI and shows the lines that fit.</li>
+  <li><strong>Logistics.</strong> Put-ins, portages, campsites and rest stops, which
+      are what decide whether a trip can be done.</li>
+  <li><strong>Weather as decision support.</strong> Wind and weather along the
+      route, not just a number for a place.</li>
+  <li><strong>Hands-free on the water.</strong> Anything you need while paddling is
+      spoken, so the phone can stay in its waterproof bag.</li>
+  <li><strong>A logbook of your trips.</strong> Record with the phone or import
+      from your watch. Rapids and stops are found from the track afterwards.</li>
+</ul>
+
+<h2>Status</h2>
+<p>Straum is a prototype in private testing on iOS (TestFlight) and Android,
+focused on Swedish rivers and lakes. It is developed by John Erik Häggström as
+an independent developer.</p>
+
+<div class="card links">
+  <a href="https://paddle-iyp7b7yo5q-lz.a.run.app/privacy">Privacy policy</a>
+  <a href="https://paddle-iyp7b7yo5q-lz.a.run.app/terms">Terms of use</a>
+  <a href="mailto:erikhgm99@gmail.com">Contact: erikhgm99@gmail.com</a>
+</div>
+
+<p class="sv" lang="sv"><strong>På svenska:</strong> Straum är en paddelapp för
+kanot och kajak som svarar på var det är värt att paddla just nu och hur det kommer
+att gå: vattenstånd och linjer i forsarna, ilägg, bärningar och lägerplatser, väder
+längs sträckan och röststyrning på vattnet. Appen är en prototyp i test och utvecklas
+av John Erik Häggström.</p>
+
+<footer>© 2026 John Erik Häggström</footer>
+
+</body>
+</html>
